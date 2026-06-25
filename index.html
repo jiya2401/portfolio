@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Jiya Singh — MERN Stack & AI/ML Developer</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="newsprint-texture font-body text-black bg-white relative">
+    <canvas id="neuralWeb" style="position: fixed; inset: 0; pointer-events: none; z-index: 0;"></canvas>
+
+    <!-- Navigation --> 
+    <nav class="navbar px-0">
+        <div class="nav-logo border-r flex flex-col items-start justify-center p-4 lg:p-6" style="width: auto; min-width: 250px;">
+            <h1 class="text-2xl lg:text-3xl font-serif uppercase tracking-tighter leading-none m-0 p-0 text-black">The Portfolio</h1>
+            <span class="edition">MERN Stack & AI/ML Developer</span>
+        </div>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div> 
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Get in Touch</a> 
+            </button>
+        </div>
+    </nav>
+
+    <div class="pt-32"></div>
+
+    <!-- Hero Section -->
+    <section class="container mb-16 border-t border-b border-r border-l border-black" id="about">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+            <!-- Main Hero Col -->
+            <div class="col-span-12 lg:col-span-8 p-8 lg:grid-border-r border-b lg:border-b-0 animate-snap flex flex-col">
+                <h1 class="text-6xl lg:text-9xl uppercase leading-none tracking-tight font-black mb-8 text-black">Jiya Singh</h1>
+
+                <div class="pt-4 border-t border-black">
+    <h2 class="text-xl lg:text-2xl font-serif font-bold uppercase border-b border-border pb-2 mb-4">
+        <i class="fa-solid fa-microchip text-red mr-2"></i>The Developer
+    </h2>
+
+    <p class="text-lg text-justify text-neutral-600 font-body">
+        <span class="drop-cap">C</span><strong>omputer Science (AI & ML) undergraduate at Marwadi University with a CGPA of 9.1. Skilled in the MERN stack, Python, and applied Machine Learning, with a strong interest in building real-world AI-integrated applications.</strong>
+
+        Passionate about AI safety and open-source. Currently contributing to <strong>GirlScript Summer of Code 2026</strong>, collaborating with developers, learning emerging technologies, and enhancing practical skills through real-world projects.
+    </p>
+</div> 
+
+               <!-- INTERACTIVE TIMELINE -->
+<div class="mt-8 border border-border hidden md:block" style="flex: 1 1 0%; min-height: 340px; position: relative; overflow: hidden; background-color: #060610; font-family: 'IBM Plex Mono', monospace;">
+    
+    <!-- Header Bar -->
+    <div style="background:#0a0a0a; padding:8px 16px; border-bottom:1px solid #1a1a1a; display:flex; justify-content:space-between; align-items:center;">
+        <span style="color:#00FFD1; font-size:11px; letter-spacing:0.1em;">JOURNEY LOG</span>
+        <span style="font-size:10px; color:#c1aaaa; letter-spacing:0.08em; text-transform:uppercase;">Click any milestone</span>
+    </div>s
+
+    <!-- Timeline Container -->
+    <div id="timelineWrap" style="padding:20px 24px; position:relative;">
+        
+        <!-- Vertical Line -->
+        <div style="position:absolute; left:48px; top:20px; bottom:20px; width:1px; background:linear-gradient(to bottom, transparent, #00FFD1, #febc2e, #f472b6, transparent);"></div>
+
+        <!-- Items -->
+        <div class="tl-item" data-title="B.Tech CSE (AI & ML)" data-detail="Joined Marwadi University, Rajkot · CGPA 9.1 · Specializing in Artificial Intelligence & Machine Learning · 2024–2028" data-color="#00FFD1" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#00FFD1; border:2px solid #060610; box-shadow:0 0 10px #00FFD1; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#00FFD1; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">B.Tech CSE (AI & ML)</span>
+                    <span style="color:#bfa9a9; font-size:10px;">2024</span>
+                </div>
+                <div class="tl-sub" style="color:#eee1e1; font-size:10px; letter-spacing:0.05em;">Marwadi University · Rajkot</div>
+                <div class="tl-detail" style="color:#b3a2a2; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Joined Marwadi University, Rajkot · CGPA 9.1 · Specializing in Artificial Intelligence & Machine Learning · 2024–2028</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#00FFD1" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#00FFD1; border:2px solid #060610; box-shadow:0 0 10px #00FFD1; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#00FFD1; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">ExploreX</span>
+                    <span style="color:#c2acac; font-size:10px;">2024</span>
+                </div>
+                <div class="tl-sub" style="color:#ead8d8; font-size:10px; letter-spacing:0.05em;">First Full-Stack Project</div>
+                <div class="tl-detail" style="color:#e2d3d3; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Built a full-stack travel planning app using Node.js · Express · MongoDB · EJS · Cloudinary. First production-ready CRUD application.</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#febc2e" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#febc2e; border:2px solid #060610; box-shadow:0 0 10px #febc2e; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#febc2e; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">RoomSync</span>
+                    <span style="color:#bba3a3; font-size:10px;">2025</span>
+                </div>
+                <div class="tl-sub" style="color:#e9d6d6; font-size:10px; letter-spacing:0.05em;">Real-Time Video Conferencing</div>
+                <div class="tl-detail" style="color:#f5ebeb; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Built P2P video conferencing with WebRTC · Socket.IO · JWT auth · screen sharing · in-room chat. First real-time architecture project.</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#febc2e" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#febc2e; border:2px solid #060610; box-shadow:0 0 10px #febc2e; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#febc2e; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">Intellify 3.0 — National Hackathon</span>
+                    <span style="color:#cbb8b8; font-size:10px;">2025</span>
+                </div>
+                <div class="tl-sub" style="color:#e1d6d6; font-size:10px; letter-spacing:0.05em;">AI Risk Mitigation System</div>
+                <div class="tl-detail" style="color:#ede4e4; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Presented AI safety platform to industry judges · Three-tier React/Node/FastAPI · MedBERT via HuggingFace · risk scoring for hallucination, bias, toxicity & PII.</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#febc2e" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#febc2e; border:2px solid #060610; box-shadow:0 0 10px #febc2e; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#febc2e; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">Graph Gladiators</span>
+                    <span style="color:#b29e9e; font-size:10px;">2025</span>
+                </div>
+                <div class="tl-sub" style="color:#e3dada; font-size:10px; letter-spacing:0.05em;">Algorithm Visualizer</div>
+                <div class="tl-detail" style="color:#ede3e3; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Full-stack graph battle app · React · TypeScript · NetworkX · BFS/DFS/Dijkstra · Power Score system · animated battle UI.</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#f472b6" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#f472b6; border:2px solid #060610; box-shadow:0 0 10px #f472b6; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#f472b6; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">GSSoC 2026 — ArcMindAI</span>
+                    <span style="color:#ae9f9f; font-size:10px;">2026</span>
+                </div>
+                <div class="tl-sub" style="color:#eae4e4; font-size:10px; letter-spacing:0.05em;">Open Source · Real-Time AI Streaming</div>
+                <div class="tl-detail" style="color:#f0e5e5; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Implemented real-time AI streaming using LangChain stream() · SSE · Next.js — replacing synchronous invoke() calls with incremental token streaming.</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#f472b6" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#f472b6; border:2px solid #060610; box-shadow:0 0 10px #f472b6; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#f472b6; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">GSSoC 2026 — NeuroVision</span>
+                    <span style="color:#ad9b9b; font-size:10px;">2026</span>
+                </div>
+                <div class="tl-sub" style="color:#e7dcdc; font-size:10px; letter-spacing:0.05em;">Open Source · Brain Tumor Detection</div>
+                <div class="tl-detail" style="color:#e3d8d8; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Analyzed 3,929 TCGA MRI scans · detected 51 corrupted images using OpenCV · generated class imbalance report for EfficientNetB4 + Attention ResUNet pipeline.</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#f472b6" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:28px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#f472b6; border:2px solid #060610; box-shadow:0 0 10px #f472b6; margin-top:2px;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #1a1a1a; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#f472b6; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">GSSoC 2026 — AegisGraph</span>
+                    <span style="color:#978989; font-size:10px;">2026</span>
+                </div>
+                <div class="tl-sub" style="color:#e7dcdc; font-size:10px; letter-spacing:0.05em;">Open Source · Fraud Detection & Graph Algorithms</div>
+                <div class="tl-detail" style="color:#f0e7e7; font-size:10px; line-height:1.6; margin-top:8px; display:none; border-top:1px solid #1a1a1a; padding-top:8px;">Fixed DFS bug in detect_circular_transfers() · added regression test · extended _normalize_timestamp() with 8 new formats · wrote 26 unit tests from zero coverage.</div>
+            </div>
+        </div>
+
+        <div class="tl-item" data-color="#00FFD1" style="display:flex; align-items:flex-start; gap:20px; margin-bottom:8px; cursor:pointer;">
+            <div style="position:relative; z-index:2; flex-shrink:0;">
+                <div class="tl-dot" style="width:18px; height:18px; border-radius:50%; background:#00FFD1; border:2px solid #060610; box-shadow:0 0 14px #00FFD1; margin-top:2px; animation: tlpulse 1.5s infinite;"></div>
+            </div>
+            <div class="tl-content" style="flex:1; padding:10px 14px; border:1px solid #00FFD133; background:#0a0a0a; transition:all 0.3s;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                    <span class="tl-title" style="color:#00FFD1; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">WatchR.ai — In Progress</span>
+                    <span style="color:#00FFD1; font-size:10px; animation: tlpulse 1.5s infinite;">● LIVE</span>
+                </div>
+                <div class="tl-sub" style="color:#444; font-size:10px; letter-spacing:0.05em;">Autonomous Competitive Intelligence Agent</div> 
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<style>
+@keyframes tlpulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+.tl-item:hover .tl-content { border-color: #00FFD122 !important; background: #0d0d1a !important; }
+.tl-item.active .tl-content { border-color: #00FFD133 !important; background: #0d0d1a !important; }
+#timelineWrap::-webkit-scrollbar { width: 3px; }
+#timelineWrap::-webkit-scrollbar-track { background: #0a0a0a; }
+#timelineWrap::-webkit-scrollbar-thumb { background: #00FFD122; }
+</style>
+            </div>
+
+            <!-- Sidebar Hero Col -->
+            <div class="col-span-12 lg:col-span-4 flex flex-col animate-snap">
+                <div class="p-8 border-b border-black flex-1 w-full bg-white">
+                    <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-4">
+                        <i class="fa-solid fa-brain text-red mr-2"></i>Progress Log 
+                    </p>
+                    <h3 class="font-serif text-3xl font-bold mb-4 leading-tight">Building AI That Takes Action, Not Just Answers</h3>
+                    <p class="text-sm text-neutral-600 text-justify font-body">
+                        From an AI risk-scoring pipeline, to open-source contributions — every project asks one question: can I make AI useful for a real problem that real people are paying money to solve? 
+                    </p>
+                    <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border);">
+                            <p class="font-mono text-xs uppercase tracking-widest mb-1" style="color:var(--accent);">
+                              <i class="fa-solid fa-satellite-dish mr-1"></i> Currently Working
+                            </p>
+                          <div class="flex items-center justify-between">
+                                <p class="font-mono text-sm font-bold" style="color:var(--text-primary); letter-spacing:0.05em;">
+                                   WatchR.ai
+                                </p>
+
+                                   <a href="https://github.com/jiya2401/watchR.ai.git"target="_blank" class="icon-box shrink-0"aria-label="View Code">
+                                      <i class="fa-brands fa-github text-xl"></i>
+                                    </a>
+                            </div>
+                    </div>
+                </div>
+                <!-- Profile placeholder -->
+                <div class="flex flex-col border-b border-border lg:border-b-0 w-full" style="background: var(--neutral-100); min-height: 200px; align-items: center; justify-content: center;">
+                   <img src="assets/profile.jpeg" alt="Jiya Singh" style="width:100%; height:100%; object-fit:cover; display:block;">
+                   <div class="font-mono text-sm uppercase tracking-widest p-4 text-center profile-caption w-full">
+                   <i class="fa-solid fa-terminal mr-2" style="color: var(--accent);"></i>Fig 1.1: Jiya Singh
+                </div>
+                </div> 
+            </div>
+        </div>
+    </section>
+
+     <!-- Projects Section -->
+    <section id="projects" class="py-16">
+        <div class="container animate-snap">
+            <div class="flex justify-between items-end mb-8 border-b-4 border-black pb-4">
+                <h2 class="text-5xl font-black uppercase tracking-tighter m-0">Projects</h2>
+            </div> 
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 border border-border">
+                <!-- RoomSync -->
+                <div class="col-span-12 lg:col-span-6 p-8 lg:grid-border-r border-b border-border hard-shadow-hover bg-neutral-100 flex flex-col justify-between cursor-pointer">
+                    <div>
+                        <div class="flex justify-between items-center mb-6 gap-2">
+                            <h3 class="text-3xl lg:text-4xl font-serif font-black uppercase mb-0 tracking-tight leading-none">RoomSync</h3>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jiya2401/RoomSync.git" target="_blank" class="icon-box shrink-0" aria-label="View Code"><i class="fa-brands fa-github text-xl"></i></a>
+                            </div>
+                        </div>
+                        <ul class="text-neutral-400 text-justify mb-4 list-disc pl-5 font-body">
+                            <li class="mb-2">Built a full-stack video conferencing app with P2P WebRTC streaming, JWT authentication, and a Socket.IO signaling server.</li>
+                            <li class="mb-2">Added screen sharing, in-room chat, mic/camera toggle, and persistent meeting history.</li>
+                            <li>End-to-end real-time architecture handling peer connection negotiation, ICE candidate exchange, and session management.</li>
+                        </ul>
+                    </div>
+                    <div class="border-t border-border pt-4 flex justify-between items-center mt-4">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag text-white">WebRTC</span>
+                            <span class="tech-tag text-white">Socket.IO</span>
+                            <span class="tech-tag text-white">MERN</span>
+                            <span class="tech-tag text-white">JWT</span>
+                        </div>
+                        <span class="font-mono text-xs text-neutral-500 uppercase shrink-0 ml-2">Fig 2.1</span>
+                    </div>
+                </div>
+
+                <!-- AI Risk Mitigation -->
+                <div class="col-span-12 lg:col-span-6 p-8 border-b border-border hard-shadow-hover bg-neutral-100 flex flex-col justify-between cursor-pointer">
+                    <div>
+                        <div class="flex justify-between items-center mb-6 gap-2">
+                            <h3 class="text-3xl lg:text-4xl font-serif font-black uppercase mb-0 tracking-tight leading-none">AI Risk Mitigation System</h3> 
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jiya2401/AI-RISK-MITIGATION-SYSTEM.git" target="_blank" class="icon-box shrink-0" aria-label="View Code"><i class="fa-brands fa-github text-xl"></i></a>
+                            </div>
+                        </div>
+                        <ul class="text-neutral-400 text-justify mb-4 list-disc pl-5 font-body">
+                            <li class="mb-2">Three-tier React/Node/FastAPI system with a risk-scoring pipeline for hallucination, bias, toxicity, and PII detection using MedBERT via HuggingFace.</li>
+                            <li class="mb-2">Presented at Intellify 3.0, a national-level hackathon, to industry judges.</li>
+                            <li>Ongoing enhancement — building production-level AI safety tooling that bridges the gap between theoretical ML and real deployment.</li>
+                        </ul>
+                    </div>
+                    <div class="border-t border-border pt-4 flex justify-between items-center mt-4">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag text-white">FastAPI</span>
+                            <span class="tech-tag text-white">MedBERT</span>
+                            <span class="tech-tag text-white">React</span>
+                            <span class="tech-tag text-white">AI Safety</span>
+                        </div>
+                        <span class="font-mono text-xs text-neutral-500 uppercase shrink-0 ml-2">Fig 2.2</span>
+                    </div>
+                </div>
+ 
+                <!-- Graph Gladiators -->
+                <div class="col-span-12 lg:col-span-6 p-8 lg:grid-border-r border-b lg:border-b-0 border-border hard-shadow-hover bg-neutral-100 flex flex-col justify-between cursor-pointer">
+                    <div>
+                        <div class="flex justify-between items-center mb-6 gap-2">
+                            <h3 class="text-3xl lg:text-4xl font-serif font-black uppercase mb-0 tracking-tight leading-none">Graph Gladiators</h3>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jiya2401/Graph-Gladiators.git" target="_blank" class="icon-box shrink-0" aria-label="View Code"><i class="fa-brands fa-github text-xl"></i></a>
+                            </div>
+                        </div>
+                        <ul class="text-neutral-400 text-justify mb-4 list-disc pl-5 font-body">
+                            <li class="mb-2">Full-stack web app using React, TypeScript, Node.js, and Python (NetworkX) to analyze and compare graphs via BFS, DFS, and Dijkstra's algorithm.</li>
+                            <li>Power Score system based on density, centrality, and connectivity, with an animated battle UI and offline fallback.</li>
+                        </ul>
+                    </div>
+                    <div class="border-t border-border pt-4 flex justify-between items-center mt-4">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag text-white">TypeScript</span>
+                            <span class="tech-tag text-white">NetworkX</span>
+                            <span class="tech-tag text-white">React</span>
+                        </div>
+                        <span class="font-mono text-xs text-neutral-500 uppercase shrink-0 ml-2">Fig 2.3</span>
+                    </div>
+                </div>
+
+                <!-- ExploreX -->
+                <div class="col-span-12 lg:col-span-6 p-8 hard-shadow-hover bg-neutral-100 flex flex-col justify-between cursor-pointer">
+                    <div>
+                        <div class="flex justify-between items-center mb-6 gap-2">
+                            <h3 class="text-3xl lg:text-4xl font-serif font-black uppercase mb-0 tracking-tight leading-none">ExploreX</h3>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jiya2401/ExploreX.git" target="_blank" class="icon-box shrink-0" aria-label="View Code"><i class="fa-brands fa-github text-xl"></i></a>
+                            </div>
+                        </div>
+                        <ul class="text-neutral-400 text-justify mb-4 list-disc pl-5 font-body">
+                            <li class="mb-2">Full-stack travel planning application using Node.js, Express.js, MongoDB, and EJS with Cloudinary for image upload and storage.</li>
+                            <li>Developed RESTful APIs for trip data management with a responsive UI and complete CRUD architecture.</li>
+                        </ul>
+                    </div>
+                    <div class="border-t border-border pt-4 flex justify-between items-center mt-4">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag text-white">Node.js</span>
+                            <span class="tech-tag text-white">MongoDB</span>
+                            <span class="tech-tag text-white">Cloudinary</span>
+                        </div>
+                        <span class="font-mono text-xs text-neutral-500 uppercase shrink-0 ml-2">Fig 2.4</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Experience / Open Source Section -->
+    <section id="experience" class="py-16 border-y border-border">
+        <div class="container animate-snap">
+            <div class="grid grid-cols-1 lg:grid-cols-12 border border-border">
+                <!-- Left label -->
+                <div class="col-span-12 lg:col-span-4 p-8 lg:border-r border-b lg:border-b-0 border-border bg-black">
+                    <p class="font-mono text-xs uppercase tracking-widest text-red mb-2">
+                        <i class="fa-solid fa-code-branch mr-2"></i>Open Source
+                    </p>
+                    <h2 class="text-5xl lg:text-7xl font-black uppercase tracking-tight mb-8">GSSoC<br>'26</h2>
+                    <p class="text-sm text-justify text-neutral-400">
+                        Contributing to production-level open source codebases under GirlScript Summer of Code 2026 — working across real-time AI streaming, medical imaging data quality, and graph algorithm bug fixes with test coverage.. 
+                    </p>
+                </div>
+                <!-- Right: contributions -->
+                <div class="col-span-12 lg:col-span-8 bg-black">
+                    <!-- ArcMindAI -->
+                    <div class="p-8 border-b border-border hover:bg-neutral-100 transition-colors duration-200">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4">
+                            <div>
+                                <h3 class="text-2xl lg:text-3xl font-serif font-bold text-white mb-1">ArcMindAI</h3>
+                                <p class="font-mono text-xs text-neutral-400 uppercase tracking-widest mb-0">Open Source Contributor — Real-Time AI Streaming</p>
+                            </div>
+                            <span class="font-mono text-red text-xs lg:text-sm uppercase tracking-widest border border-red px-2 py-1 mt-2 md:mt-0 relative md:-top-2">GSSoC 2026</span>
+                        </div>
+                        <ul class="text-neutral-400 text-justify mb-4 list-disc pl-5 font-body">
+                            <li class="mb-2">Implemented real-time AI response streaming using LangChain's <code>stream()</code> API, Server-Sent Events (SSE), and Next.js — replacing synchronous <code>invoke()</code> calls with incremental token streaming.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag text-white">Next.js</span>
+                            <span class="tech-tag text-white">LangChain</span>
+                            <span class="tech-tag text-white">SSE</span>
+                        </div> 
+                    </div>
+                    <!-- NeuroVision -->
+                    <div class="p-8 border-b border-border hover:bg-neutral-100 transition-colors duration-200">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4">
+                            <div>
+                                <h3 class="text-2xl lg:text-3xl font-serif font-bold text-white mb-1">NeuroVision</h3>
+                                <p class="font-mono text-xs text-neutral-400 uppercase tracking-widest mb-0">Open Source Contributor — Brain Tumor Detection</p>
+                            </div>
+                            <span class="font-mono text-red text-xs lg:text-sm uppercase tracking-widest border border-red px-2 py-1 mt-2 md:mt-0 relative md:-top-2">GSSoC 2026</span>
+                        </div>
+                        <ul class="text-neutral-400 text-justify mb-4 list-disc pl-5 font-body">
+                            <li class="mb-2">Performed dataset quality analysis on MRI scans — detecting corrupted images using OpenCV and ensuring data integrity for a brain tumor detection pipeline.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag text-white">OpenCV</span>
+                            <span class="tech-tag text-white">EfficientNetB4</span> 
+                            <span class="tech-tag text-white">Medical Imaging</span>
+                        </div>
+                    </div>
+                     <!-- AegisGraph Sentinel 2.0 -->
+                   <div class="p-8 hover:bg-neutral-900 transition-colors duration-200">
+                     <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4">
+                     <div>
+                           <h3 class="text-2xl lg:text-3xl font-serif font-bold text-white mb-1">AegisGraph Sentinel 2.0</h3>
+                           <p class="font-mono text-xs text-neutral-400 uppercase tracking-widest mb-0">Open Source Contributor — Fraud Detection & Graph Algorithms</p>
+                     </div>
+                      <span class="font-mono text-red text-xs lg:text-sm uppercase tracking-widest border border-red px-2 py-1 mt-2 md:mt-0 relative md:-top-2">GSSoC 2026</span>
+                    </div>
+                      <ul class="text-neutral-400 text-justify mb-4 list-disc pl-5 font-body">
+                         <li class="mb-2">Fixed a DFS bug in <code>detect_circular_transfers()</code> causing duplicate fraud ring cycles due to incorrect visited node tracking — added a regression test to prevent future regressions.</li>
+                         <li>Extended <code>_normalize_timestamp()</code> with 8 new formats and wrote 26 unit tests, bringing test coverage from zero to full across all supported input types.</li>
+                    </ul>
+                    <div class="flex flex-wrap gap-2"> 
+                      <span class="tech-tag text-white">Python</span>
+                      <span class="tech-tag text-white">DFS</span>
+                      <span class="tech-tag text-white">Graph Algorithms</span>
+                      <span class="tech-tag text-white">Unit Testing</span>
+                    </div>
+                   </div>
+                </div> 
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Ticker -->
+    <section id="skills" class="py-16 pb-0">
+        <h2 class="text-center text-4xl font-black uppercase mb-8">Technical Skills</h2>  
+        <div class="ticker-wrap border-y mt-8">
+            <div class="ticker">
+                <div class="ticker-item">Python <span class="ticker-item-separator">✦</span> JavaScript <span class="ticker-item-separator">✦</span> Java <span class="ticker-item-separator">✦</span> SQL <span class="ticker-item-separator">✦</span> React <span class="ticker-item-separator">✦</span> Node.js <span class="ticker-item-separator">✦</span> Next.js <span class="ticker-item-separator">✦</span> MongoDB <span class="ticker-item-separator">✦</span> Express <span class="ticker-item-separator">✦</span> FastAPI <span class="ticker-item-separator">✦</span> NumPy <span class="ticker-item-separator">✦</span> Pandas <span class="ticker-item-separator">✦</span> Scikit-learn <span class="ticker-item-separator">✦</span> OpenAI API <span class="ticker-item-separator">✦</span> HuggingFace <span class="ticker-item-separator">✦</span> LangChain <span class="ticker-item-separator">✦</span> WebRTC <span class="ticker-item-separator">✦</span> OpenCV <span class="ticker-item-separator">✦</span> Git & GitHub <span class="ticker-item-separator">✦</span> DSA</div>
+                <div class="ticker-item">Python <span class="ticker-item-separator">✦</span> JavaScript <span class="ticker-item-separator">✦</span> Java <span class="ticker-item-separator">✦</span> SQL <span class="ticker-item-separator">✦</span> React <span class="ticker-item-separator">✦</span> Node.js <span class="ticker-item-separator">✦</span> Next.js <span class="ticker-item-separator">✦</span> MongoDB <span class="ticker-item-separator">✦</span> Express <span class="ticker-item-separator">✦</span> FastAPI <span class="ticker-item-separator">✦</span> NumPy <span class="ticker-item-separator">✦</span> Pandas <span class="ticker-item-separator">✦</span> Scikit-learn <span class="ticker-item-separator">✦</span> OpenAI API <span class="ticker-item-separator">✦</span> HuggingFace <span class="ticker-item-separator">✦</span> LangChain <span class="ticker-item-separator">✦</span> WebRTC <span class="ticker-item-separator">✦</span> OpenCV <span class="ticker-item-separator">✦</span> Git & GitHub <span class="ticker-item-separator">✦</span> DSA</div>
+                <div class="ticker-item">Python <span class="ticker-item-separator">✦</span> JavaScript <span class="ticker-item-separator">✦</span> Java <span class="ticker-item-separator">✦</span> SQL <span class="ticker-item-separator">✦</span> React <span class="ticker-item-separator">✦</span> Node.js <span class="ticker-item-separator">✦</span> Next.js <span class="ticker-item-separator">✦</span> MongoDB <span class="ticker-item-separator">✦</span> Express <span class="ticker-item-separator">✦</span> FastAPI <span class="ticker-item-separator">✦</span> NumPy <span class="ticker-item-separator">✦</span> Pandas <span class="ticker-item-separator">✦</span> Scikit-learn <span class="ticker-item-separator">✦</span> OpenAI API <span class="ticker-item-separator">✦</span> HuggingFace <span class="ticker-item-separator">✦</span> LangChain <span class="ticker-item-separator">✦</span> WebRTC <span class="ticker-item-separator">✦</span> OpenCV <span class="ticker-item-separator">✦</span> Git & GitHub <span class="ticker-item-separator">✦</span> DSA</div>
+            </div>
+        </div> 
+    </section>
+
+   
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-16">
+        <div class="container animate-snap">
+            <h2 class="text-4xl font-black uppercase mb-8 pb-4">
+                <i class="fa-solid fa-trophy text-red mr-3"></i>Achievements & Certifications
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 border border-border bg-neutral-100 hard-shadow-hover cursor-pointer transition-all duration-300">
+                    <h3 class="text-xl font-serif font-bold text-white mb-2">Intellify 3.0 — National Hackathon</h3>
+                    <p class="font-mono text-xs text-red uppercase tracking-widest mb-4 border-b border-border pb-2">Marwadi University · 2025</p>
+                    <p class="text-neutral-400 text-sm font-body text-justify">Presented the AI Risk Mitigation System to industry judges at this national-level hackathon — a three-tier AI safety platform analyzing generated content for hallucination, bias, toxicity, and PII risks.</p>
+                </div>
+                <div class="p-8 border border-border bg-neutral-100 hard-shadow-hover cursor-pointer transition-all duration-300">
+                    <h3 class="text-xl font-serif font-bold text-white mb-2">IBM — Python for Data Science, AI & Dev</h3>
+                    <p class="font-mono text-xs text-red uppercase tracking-widest mb-4 border-b border-border pb-2">Coursera · Certified</p>
+                    <p class="text-neutral-400 text-sm font-body text-justify">Comprehensive certification covering Python fundamentals, data science toolkits, and applied AI development with IBM's professional curriculum on Coursera.</p>
+                </div>
+                <div class="p-8 border border-border bg-neutral-100 hard-shadow-hover cursor-pointer transition-all duration-300">
+                    <h3 class="text-xl font-serif font-bold text-white mb-2">Microsoft Azure Fundamentals</h3>
+                    <p class="font-mono text-xs text-red uppercase tracking-widest mb-4 border-b border-border pb-2">Microsoft · AZ-900</p>
+                    <p class="text-neutral-400 text-sm font-body text-justify">Certified in core Azure cloud concepts, services, pricing models, and compliance. Also holds Oracle Academy SQL and GeeksforGeeks Generative AI certifications.</p>
+                </div>
+            </div>
+
+            <!-- Education Block -->
+            <div  id="education" class="mt-12 border border-border grid grid-cols-1 lg:grid-cols-12">
+                <div class="col-span-12 lg:col-span-4 p-8 lg:border-r border-b lg:border-b-0 border-border bg-black">
+                    <p class="font-mono text-xs uppercase tracking-widest text-red mb-2"><i class="fa-solid fa-graduation-cap mr-2"></i>Education</p>
+                    <h3 class="text-4xl font-black uppercase tracking-tight text-white mb-4">Academic<br>Record</h3>
+                    <div class="font-mono text-xs text-neutral-400 uppercase tracking-widest">2024 – 2028</div>
+                </div>
+                <div class="col-span-12 lg:col-span-8 p-8 bg-black">
+                    <h3 class="text-2xl lg:text-3xl font-serif font-bold text-white mb-2">B.Tech Computer Science & Engineering</h3>
+                    <p class="font-mono text-xs text-red uppercase tracking-widest mb-4">Artificial Intelligence & Machine Learning · Marwadi University, Rajkot</p>
+                    <div class="flex items-center gap-4 mt-6">
+                        <div class="border-2 border-red p-4 text-center">
+                            <div class="text-4xl font-black text-white font-serif">9.1</div>
+                            <div class="font-mono text-xs text-neutral-400 uppercase tracking-widest mt-1">CGPA / 10.0</div>
+                        </div>
+                        <div class="text-neutral-400 text-sm font-body text-justify">
+                            Maintaining a 9.1 CGPA across AI/ML-focused coursework while simultaneously shipping production-level projects, contributing to open source, and participating in national hackathons.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16">
+        <div class="container animate-snap">
+            <div class="grid grid-cols-1 lg:grid-cols-12 border-4 border-black bg-white">
+                <div class="col-span-12 lg:col-span-7 p-8 lg:p-16 lg:border-r border-b lg:border-b-0 border-black flex flex-col justify-between">
+                    <div>
+                        <div class="font-serif text-2xl text-neutral-400 tracking-[1em] mb-8">&#x2727; &#x2727; &#x2727;</div>
+                        <h2 class="text-6xl lg:text-8xl font-black uppercase tracking-tighter leading-none mb-8 text-black">Open<br>For<br>Opportunities</h2> 
+                        <p class="text-xl max-w-lg text-neutral-600 font-body drop-cap">T</p>
+                        <p class="text-xl max-w-lg text-neutral-600 font-body mt-2">
+                            he desk is currently open to internships, research collaborations, open source contributions, and AI/ML projects. 
+                        </p>
+                    </div>
+                </div>
+                <div class="col-span-12 lg:col-span-5 p-8 lg:p-16 flex flex-col justify-center bg-neutral-100"> 
+                    <div class="w-full">
+                        <h3 class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-4 border-b border-black pb-2">Direct Correspondence</h3>
+                        <div class="mb-12">
+                            <h4 class="font-serif text-3xl font-bold mb-4">Electronic Mail</h4>
+                            <a href="mailto:jiyasingh2401@gmail.com" class="border-2 border-black p-6 hard-shadow-hover bg-white flex justify-between items-center transition-colors">
+                                <span class="font-mono text-black uppercase tracking-widest font-bold" style="font-size: 0.75rem;">jiyasingh2401@gmail.com</span>
+                                <i class="fa-solid fa-arrow-right text-2xl"></i>
+                            </a>
+                        </div>
+                        <h3 class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-4 border-b border-black pb-2">Digital Profiles</h3>
+                        <div class="flex gap-4 mb-12 w-full">
+                            <a href="https://github.com/jiya2401" target="_blank" class="icon-box hard-shadow-hover bg-white flex flex-col" style="flex: 1; height: 120px; width: auto;" aria-label="GitHub">
+                                <i class="fa-brands fa-github text-4xl mb-2"></i>
+                                <span class="font-mono text-xs uppercase tracking-widest">GitHub</span>
+                            </a>
+                            <a href="https://linkedin.com/in/jiya-singh24" target="_blank" class="icon-box hard-shadow-hover bg-white flex flex-col" style="flex: 1; height: 120px; width: auto;" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin text-4xl mb-2"></i>
+                                <span class="font-mono text-xs uppercase tracking-widest">LinkedIn</span>
+                            </a>
+                        </div>
+                        <a href="mailto:jiyasingh2401@gmail.com" class="btn btn-primary text-xl w-full py-4 uppercase tracking-widest text-center" style="display: block;">Draft Message</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-black py-8 bg-white mt-16">
+        <div class="container flex flex-col md:flex-row justify-between items-center">
+            <p class="font-mono text-xs uppercase tracking-widest text-neutral-600 mb-0">
+                &copy; <span id="current-year"></span> Jiya Singh
+            </p>
+            <p class="font-mono text-xs uppercase tracking-widest text-neutral-600 mt-4 md:mt-0 mb-0">
+                Portfolio Version: 1.0 | <span id="edition-date"></span>
+            </p>
+        </div>
+    </footer> 
+
+    <script src="script.js"></script>
+</body>
+</html>
